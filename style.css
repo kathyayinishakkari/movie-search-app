@@ -1,0 +1,121 @@
+/* colors */
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+  background: #280905;
+  color: white;
+}
+
+/* navbar */
+header {
+  background: #740a03;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #e6501b;
+}
+
+#search-input {
+  padding: 10px;
+  width: 300px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* FULL WIDTH GRID (no empty space) */
+#movie-container {
+  padding: 30px;
+
+  /* center container */
+  max-width: 1400px;
+  margin: 0 auto;
+
+  display: grid;
+
+  /* fixed responsive columns */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 20px;
+}
+
+
+
+/* movie card */
+.movie-card {
+  background: #c3110c;
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+  background: #e6501b;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* overlay background */
+#movie-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+#movie-modal.show {
+  display: flex;
+}
+
+/* small popup */
+.modal-content {
+  background: #740a03;
+  padding: 20px;
+  width: 420px;
+  max-width: 90%;
+  border-radius: 12px;
+  position: relative;
+}
+
+/* small poster */
+.modal-content img {
+  width: 120px;
+  float: left;
+  margin-right: 15px;
+  border-radius: 8px;
+}
+
+/* close button */
+#close-btn {
+  position: absolute;
+  right: 12px;
+  top: 8px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* clear float */
+.modal-content::after {
+  content: "";
+  display: block;
+  clear: both;
+}

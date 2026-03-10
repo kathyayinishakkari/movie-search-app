@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movies</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="https://static.vecteezy.com/system/resources/previews/011/860/693/non_2x/its-movie-time-vector.jpg">
+</head>
+
+<body>
+
+<header>
+  <h1 class="logo">My Movies App</h1>
+  <input id="search-input" placeholder="Search movie and press Enter..." />
+</header>
+
+<!-- movie grid -->
+<main id="movie-container"></main>
+
+<!-- small popup modal -->
+<div id="movie-modal">
+  <div class="modal-content">
+
+    <span id="close-btn">✖</span>
+
+    <img id="modal-poster" />
+
+    <h3 id="modal-title"></h3>
+    <p><strong>Rating:</strong> <span id="modal-rating"></span></p>
+    <p><strong>Synopsis:</strong></p>
+    <p id="modal-plot"></p>
+
+    <p><strong>Cast:</strong> <span id="modal-cast"></span></p>
+    <p><strong>Director:</strong> <span id="modal-director"></span></p>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
